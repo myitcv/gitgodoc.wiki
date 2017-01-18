@@ -6,3 +6,4 @@
 * Tidy up code and complete inline TODOs
 * Some sort of strategy for handling a git repo not being available when it comes to do something; backoff?
 * Better support for detecting when godoc instance is available... retry backoff?
+* Set aggressive no-cache headers
