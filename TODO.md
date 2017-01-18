@@ -4,3 +4,5 @@
 * Add commit ids to page footers
 * Come up with a better approach than HTML re-writing of `href` and `src` attributes
 * Tidy up code and complete inline TODOs
+* Some sort of strategy for handling a git repo not being available when it comes to do something; backoff?
+* Better support for detecting when godoc instance is available... retry backoff?
